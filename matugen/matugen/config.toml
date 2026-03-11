@@ -1,0 +1,25 @@
+[config]
+
+[templates.matuwall]
+input_path = '~/.config/matugen/templates/matuwall-colors.json'
+output_path = '~/.config/matuwall/colors.json'
+
+[templates.rofi-colors]
+input_path = '~/.config/matugen/templates/rofi-colors.rasi'
+output_path = '~/.config/rofi/colors/matugen.rasi'
+
+[templates.zen]
+input_path = '~/.config/matugen/templates/zen-colors.css'
+output_path = '/home/rafxi/.zen/lzrqxhmc.Default (release)/chrome/matugen-colors.css'
+
+[templates.kitty]
+input_path = '~/.config/matugen/templates/kitty-colors.conf'
+output_path = '~/.config/kitty/current_theme.conf'
+
+[templates.vscode]
+input_path = '~/.config/matugen/templates/vscode-colors.json'
+output_path = '~/.config/Code/User/settings.json'
+
+[templates.discord]
+input_path = '~/.config/matugen/templates/discord-colors.css'
+output_path = '~/.config/Vencord/settings/quickCss.css'

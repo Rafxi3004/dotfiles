@@ -1,0 +1,15 @@
+{
+  "window_bg": "{{colors.background.default.rgba | set_alpha: 0.30}}",
+  "text_color": "{{colors.primary.default.hex}}",
+  "header_bg_start": "{{colors.background.default.rgba | set_alpha: 0.58}}",
+  "header_bg_end": "{{colors.background.default.rgba | set_alpha: 0.78}}",
+  "backdrop_bg": "{{colors.background.default.rgba | set_alpha: 0.0}}",
+  "card_bg": "{{colors.secondary.default.hex}}0A",
+  "card_border": "{{colors.secondary.default.hex}}0D",
+  "card_hover_bg": "{{colors.secondary.default.hex}}14",
+  "card_hover_border": "{{colors.primary.default.hex}}33",
+  "card_selected_bg": "{{colors.primary.default.hex}}1F",
+  "card_selected_border": "{{colors.primary.default.hex}}59",
+  "applied_text": "{{colors.primary.default.hex}}",
+  "applied_overlay_bg": "{{colors.background.default.hex}}E6"
+}
